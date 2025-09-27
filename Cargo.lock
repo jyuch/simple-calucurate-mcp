@@ -631,7 +631,6 @@ version = "0.1.0"
 dependencies = [
  "rmcp",
  "serde",
- "serde_json",
  "tokio",
 ]
 
